@@ -1,0 +1,12 @@
+{
+  "name": "FitAI – Smart Gym Coach",
+  "description": "A dark-themed, AI-powered fitness assistant with workout plans, vision-based food analysis, and tiered subscriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Chatbot",
+    "Vision Analysis",
+    "Workout Tracking"
+  ]
+}
